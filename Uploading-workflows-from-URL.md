@@ -15,13 +15,15 @@ For example if we want to get the workflow of [Virtual screening of the SARS-CoV
 <summary>Workflow URL from usegalaxy.* workflows</summary>
 
 The same workflow can also be obtained with following methods:
+
 * Getting the URL from the browser address bar while working with workflows in Galaxy. This will also give the same URL as obtained from training/tutorial website.
 [[images/galaxy-workflow-url_browser.png]]
 
-* Getting the URL of workflow .ga file which has the workflow id in resepct to corresponding usegalaxy.\*. Which is located on the right side in the specific workflow window of usegalaxy.\*
+* Getting the URL of workflow .ga file which has the workflow id in respect to corresponding usegalaxy.\*. Which is located on the right side in the specific workflow window of usegalaxy.\*
+
 [[images/galaxy-workflow-url_ga_file.png]]
 
-After copying we get URL such as: [https://usegalaxy.eu/workflow/export_to_file?id=d215fbfaf38f2ff0](https://usegalaxy.eu/workflow/export_to_file?id=d215fbfaf38f2ff0). Which upon clicking allows us to download the galaxy workflow file (.ga format). 
+* After copying we get URL such as: [https://usegalaxy.eu/workflow/export_to_file?id=d215fbfaf38f2ff0](https://usegalaxy.eu/workflow/export_to_file?id=d215fbfaf38f2ff0). Which upon clicking allows us to download the galaxy workflow file (.ga format). 
 </details>
 
 <details>
@@ -40,10 +42,10 @@ After copying we get URL such as: [https://usegalaxy.eu/workflow/export_to_file?
 
 * If you have URL with workflow ID as shown above then it would be as follows
 [[images/galaxy-workflow-url_ga_file-remote.png]]
-* You can also choose if you want to upload a copy of workflow file
-* Click on Register to register the workflow
-* In the next screen fill out project related form to complete the registration of workflow
-* In the end click on Upload and Save
+* You can also choose <strong>Upload a copy</strong> if you want to keep a copy of workflow file in Workflowhub
+* Click on <strong>Register</strong> to register the workflow
+* In the next screen fill out project related details to complete the registration of workflow
+* In the end click on <strong>Upload and Save</strong>
 
 </details>
 
