@@ -1,0 +1,6 @@
+* [Home](./Home)
+* [Registering](./Registering)
+* [Logging in](./Logging-in)
+* [Registering workflows](./How-to-register-your-workflow(s)-in-WorkflowHub)
+  * [Uploading Galaxy workflows](./Uploading-Galaxy-workflows)
+  * [Uploading workflows from URL](./Uploading-workflows-from-URL)
