@@ -57,8 +57,6 @@ Getting the URL of a workflow in myexpeworkflow from workflows which are set to 
 * Paste the URL and click on Test
 * Select the Workflow type if it is automatically not detected
 * In this instance specify the workflow type as "Galaxy"
-* If you have URL with workflow ID as shown above then it would be as follows
-[[images/galaxy-workflow-url_ga_file-remote.png]]
 * You can also choose if you want to upload a copy of workflow file
 * Click on Register to register the workflow
 * In the next screen fill out project related form to complete the registration of workflow
